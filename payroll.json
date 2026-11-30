@@ -1,12 +1,12 @@
 {
-  "_period": "Oct 12 - Oct 25, 2026",
+  "_period": "Oct 26 - Nov 8, 2026",
   "ROS7392": {
-    "otHours": 2.42,
+    "otHours": 2.38,
     "dedType": "",
     "dedHours": 0,
-    "commissions": 0,
+    "commissions": 1100,
     "incentives": 0,
-    "bonuses": 65
+    "bonuses": 85
   },
   "OMR5147": {
     "otHours": 0,
@@ -17,20 +17,20 @@
     "bonuses": 0
   },
   "MAR8264": {
-    "otHours": 9.97,
+    "otHours": 19.18,
     "dedType": "",
     "dedHours": 0,
-    "commissions": 0,
+    "commissions": 350,
     "incentives": 0,
-    "bonuses": 85
+    "bonuses": 0
   },
   "KSH3958": {
     "otHours": 0,
     "dedType": "",
     "dedHours": 0,
-    "commissions": 0,
+    "commissions": 350,
     "incentives": 0,
-    "bonuses": 5
+    "bonuses": 75
   },
   "IST2849": {
     "otHours": 0,
@@ -52,52 +52,52 @@
     "otHours": 0,
     "dedType": "",
     "dedHours": 0,
-    "commissions": 0,
+    "commissions": 600,
     "incentives": 0,
     "bonuses": 0
   },
   "KEN5827": {
-    "otHours": 0,
-    "dedType": "hours",
-    "dedHours": 4.72,
+    "otHours": 9.85,
+    "dedType": "",
+    "dedHours": 0,
     "commissions": 0,
     "incentives": 31.6,
     "bonuses": 0
   },
   "WAR8472": {
-    "otHours": 0,
+    "otHours": 3.8,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
-    "incentives": 0,
+    "incentives": 63.49,
     "bonuses": 0
   },
   "GIE2958": {
-    "otHours": 13.87,
+    "otHours": 15.84,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
-    "incentives": 0,
+    "incentives": 57.29,
     "bonuses": 0
   },
   "KAR7361": {
-    "otHours": 9,
+    "otHours": 12.5,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
-    "incentives": 0,
-    "bonuses": 0
+    "incentives": 75,
+    "bonuses": 240
   },
   "LIN6284": {
-    "otHours": 20.23,
+    "otHours": 19.34,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
-    "incentives": 0,
-    "bonuses": 128
+    "incentives": 128,
+    "bonuses": 176
   },
   "ALV3947": {
-    "otHours": 11.95,
+    "otHours": 17,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
