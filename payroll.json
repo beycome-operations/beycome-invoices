@@ -18,10 +18,10 @@
   },
   "MAR8264": {
     "otHours": 0.59,
-    "dedType": "",
-    "dedHours": 0,
+    "dedType": "hours",
+    "dedHours": 17,
     "commissions": 0,
-    "incentives": -85,
+    "incentives": 0,
     "bonuses": 155
   },
   "KSH3958": {
@@ -66,8 +66,8 @@
   },
   "WAR8472": {
     "otHours": 0,
-    "dedType": "hours",
-    "dedHours": 1.26,
+    "dedType": "",
+    "dedHours": 0,
     "commissions": 0,
     "incentives": 0,
     "bonuses": 0
@@ -106,8 +106,8 @@
   },
   "LAB7832": {
     "otHours": 0,
-    "dedType": "hours",
-    "dedHours": 14.99,
+    "dedType": "",
+    "dedHours": 0,
     "commissions": 0,
     "incentives": 0,
     "bonuses": 0
