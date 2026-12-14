@@ -1,12 +1,12 @@
 {
-  "_period": "Oct 26 - Nov 8, 2026",
+  "_period": "Nov 9 - Nov 22, 2026",
   "ROS7392": {
-    "otHours": 2.38,
+    "otHours": 0,
     "dedType": "",
     "dedHours": 0,
-    "commissions": 1100,
+    "commissions": 0,
     "incentives": 0,
-    "bonuses": 85
+    "bonuses": 115
   },
   "OMR5147": {
     "otHours": 0,
@@ -17,20 +17,20 @@
     "bonuses": 0
   },
   "MAR8264": {
-    "otHours": 19.18,
+    "otHours": 0.59,
     "dedType": "",
     "dedHours": 0,
-    "commissions": 350,
-    "incentives": 0,
-    "bonuses": 0
+    "commissions": 0,
+    "incentives": -85,
+    "bonuses": 155
   },
   "KSH3958": {
     "otHours": 0,
     "dedType": "",
     "dedHours": 0,
-    "commissions": 350,
+    "commissions": 0,
     "incentives": 0,
-    "bonuses": 75
+    "bonuses": 60
   },
   "IST2849": {
     "otHours": 0,
@@ -45,19 +45,19 @@
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
-    "incentives": 0,
+    "incentives": 1500,
     "bonuses": 0
   },
   "CHR4738": {
     "otHours": 0,
     "dedType": "",
     "dedHours": 0,
-    "commissions": 600,
+    "commissions": 0,
     "incentives": 0,
     "bonuses": 0
   },
   "KEN5827": {
-    "otHours": 9.85,
+    "otHours": 11.38,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
@@ -65,15 +65,15 @@
     "bonuses": 0
   },
   "WAR8472": {
-    "otHours": 3.8,
-    "dedType": "",
-    "dedHours": 0,
+    "otHours": 0,
+    "dedType": "hours",
+    "dedHours": 1.26,
     "commissions": 0,
     "incentives": 0,
     "bonuses": 0
   },
   "GIE2958": {
-    "otHours": 15.84,
+    "otHours": 3.79,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
@@ -81,23 +81,23 @@
     "bonuses": 0
   },
   "KAR7361": {
-    "otHours": 12.5,
+    "otHours": 7.77,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
     "incentives": 0,
-    "bonuses": 240
+    "bonuses": 75
   },
   "LIN6284": {
-    "otHours": 19.34,
+    "otHours": 24.69,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
     "incentives": 0,
-    "bonuses": 176
+    "bonuses": 2
   },
   "ALV3947": {
-    "otHours": 17,
+    "otHours": 19.11,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
@@ -105,15 +105,15 @@
     "bonuses": 0
   },
   "LAB7832": {
-    "otHours": 17,
-    "dedType": "",
-    "dedHours": 0,
+    "otHours": 0,
+    "dedType": "hours",
+    "dedHours": 14.99,
     "commissions": 0,
     "incentives": 0,
     "bonuses": 0
   },
   "GRE5173": {
-    "otHours": 0,
+    "otHours": 3.77,
     "dedType": "",
     "dedHours": 0,
     "commissions": 0,
